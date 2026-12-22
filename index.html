@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sentinel | Cybersecurity Monitor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">S</span><div><strong>SENTINEL</strong><small>CYBERSECURITY MONITOR</small></div></div>
+    <div class="status"><span class="pulse"></span> DEMO ENVIRONMENT <span class="divider">|</span> <span id="clock">--:--:--</span></div>
+  </header>
+  <main class="container">
+    <section class="intro">
+      <div><p class="eyebrow">SECURITY OPERATIONS CENTER</p><h1>Threat Monitoring Dashboard</h1><p class="muted">A safe, simulated demonstration of security event monitoring and alert triage.</p></div>
+      <button id="simulateBtn" class="primary">＋ Simulate security event</button>
+    </section>
+    <section class="metrics">
+      <article class="metric"><span class="metric-label">Events monitored</span><strong id="totalEvents">128</strong><small>Simulated events</small></article>
+      <article class="metric"><span class="metric-label">Open alerts</span><strong id="openAlerts">3</strong><small class="warn-text">Requires review</small></article>
+      <article class="metric"><span class="metric-label">Blocked attempts</span><strong id="blocked">12</strong><small class="good-text">Demo response status</small></article>
+      <article class="metric"><span class="metric-label">System status</span><strong class="healthy">Healthy</strong><small>All demo modules online</small></article>
+    </section>
+    <section class="panel">
+      <div class="panel-heading"><div><h2>Security events</h2><p class="muted">Illustrative data — not live network traffic</p></div><div class="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="High">High</button><button class="filter" data-filter="Medium">Medium</button><button class="filter" data-filter="Low">Low</button></div></div>
+      <div class="table-wrap"><table><thead><tr><th>TIME</th><th>EVENT</th><th>SOURCE</th><th>SEVERITY</th><th>STATUS</th><th>ACTION</th></tr></thead><tbody id="eventRows"></tbody></table></div>
+    </section>
+    <section class="lower-grid">
+      <article class="panel"><div class="panel-heading"><div><h2>Alert distribution</h2><p class="muted">Current sample dataset</p></div></div><div class="bars"><div class="bar-row"><span>High</span><div class="bar-track"><i class="high-bar" style="width:25%"></i></div><b id="highCount">1</b></div><div class="bar-row"><span>Medium</span><div class="bar-track"><i class="medium-bar" style="width:50%"></i></div><b id="mediumCount">2</b></div><div class="bar-row"><span>Low</span><div class="bar-track"><i class="low-bar" style="width:25%"></i></div><b id="lowCount">1</b></div></div></article>
+      <article class="panel"><div class="panel-heading"><div><h2>Recommended practices</h2><p class="muted">Basic defensive checklist</p></div></div><ul class="checklist"><li><span>✓</span> Use multi-factor authentication</li><li><span>✓</span> Keep software and devices updated</li><li><span>✓</span> Review unusual sign-in activity</li><li><span>✓</span> Use unique, strong passwords</li></ul></article>
+    </section>
+    <footer>Sentinel demo project · Local browser simulation · No real devices or networks are scanned</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
